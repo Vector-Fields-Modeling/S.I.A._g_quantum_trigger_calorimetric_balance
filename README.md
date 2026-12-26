@@ -6,7 +6,7 @@ This component implements the analytical and computational modeling of the **Sca
 
 The script renders a dual-axis temporal evolution plot spanning from $0$ to $1.5\ \text{ns}$:
 
-* **Pre-Breakdown Fowler-Nordheim Current $\(I_{FN}(t)\)$:** Tracks the constant quantum field emission current ($62.83\ \text{mA}$) sustained across the effective hemispherical apex area ($A_{\text{eff}} = 6.2832 \times 10^{-14}\ \text{m}^2$) up to the $1.0\ \text{ns}$ cutoff.
+* **Pre-Breakdown Fowler-Nordheim Current $\(I_{\text{FN}}(t)\)$:** Tracks the constant quantum field emission current ($62.83\ \text{mA}$) sustained across the effective hemispherical apex area ($A_{\text{eff}} = 6.2832 \times 10^{-14}\ \text{m}^2$) up to the $1.0\ \text{ns}$ cutoff.
 * **Confined Thermal Energy $\(E_{\text{inj}}(t)\)$:** Maps the linear accumulation of injected thermal energy driven by an instantaneous power of $P = 3,141.59\ \text{W}$ at $V_0 = 50\ \text{kV}$, pinpointing the **Thermal Micro-Eruption** threshold ($E_{\text{inj}} = 3.1415\ \mu\text{J}$) at $t = 1.0\ \text{ns}$.
 
 ## 🛠️ Technical Details & Specifications
