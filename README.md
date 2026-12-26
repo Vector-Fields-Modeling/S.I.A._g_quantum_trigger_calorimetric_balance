@@ -11,7 +11,7 @@ The script renders a dual-axis temporal evolution plot spanning from $0$ to $1.5
 
 ## 🛠️ Technical Details & Specifications
 
-* **Mathematical Foundations:** Computes effective emission area via $A_{\text{eff}} = 2\pi r_{\text{tip}}^2$ ($r_{\text{tip}} = 0.1\ \mu\text{m}$), enforces the adopted thermal stability current density limit ($J_{\text{lim}} = 10^{12}\ \text{A/m}^2$), and integrates instantaneous power $P = V_0 \cdot I_{FN}$ over the $1.0\ \text{ns}$ trigger window.
+* **Mathematical Foundations:** Computes effective emission area via $A_{\text{eff}} = 2\pi r_{\text{tip}}^2$ ($r_{\text{tip}} = 0.1\ \mu\text{m}$), enforces the adopted thermal stability current density limit ($J_{\text{lim}} = 10^{12}\ \text{A/m}^2$), and integrates instantaneous power $P = V_0 \cdot I_{\text{FN}}$ over the $1.0\ \text{ns}$ trigger window.
 * **Core Dependencies:** `numpy`, `matplotlib`.
 * **Execution Paradigm:** Generates a 300 DPI dual-axis (`twinx`) analytical figure and prints exact console diagnostics for trigger current and total injected energy.
 
